@@ -277,7 +277,7 @@ So how did I go with conquering the mountain? It was a failure! I attempted to h
 
 To compound my failed attempt, I ended up with a mild cold from the wintry wet weather exposure. Happy birthday, indeed!
 
-Oh well. Technically I've still "climbed Cradle Mountain" on my 28th birthday, no?
+Oh well. Technically I've still "climbed Cradle Mountain" on my birthday, no?
 
 Beyond mountains and nature, I should also mention I spent a short time exploring Launceston, a small riverside city of 110,000-ish people in northern Tasmania. I'd describe it as a cosy town, though it was regrettably more of a ghost village in the final leg of my stay due to a public holiday. Can't blame many of the locals for wanting to clear out and visit the natural treasures in their own backyard.
 
