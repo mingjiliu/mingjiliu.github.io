@@ -49,7 +49,6 @@ notebooks fall into the flames..."*
   "@type": "Person",
   "name": "Mingji Liu",
   "url": "https://mingjiliu.com/",
-  "email": "mailto:liumigni@migniliu.com",
   "description": "Writer and photographer: poetry, essays, travel writing, reviews, and academic publications.",
   "sameAs": [
     "https://github.com/mingjiliu"
