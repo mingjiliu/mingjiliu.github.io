@@ -13,9 +13,9 @@ I've only ever been back to China in the thicket of winter, when the green of th
 
 ## 火 — Fire
 
-It is nearly Chinese New Year. We return to the old family village. My uncle demonstrates to me his favourite pastime as a child growing up in Jiangsu countryside: burning dry grass in the fallow fields. It snarls like firecrackers. It is a hungry and industrious blaze. I look down near my feet and see wretched little fish darting in the irrigation canals.
+It is nearly Chinese New Year. We return to the old family village. My uncle demonstrates to me his favourite pastime as a child growing up in the Jiangnan countryside: burning dry grass in the fallow fields. It snarls like firecrackers. It is a hungry and industrious blaze. I look down near my feet and see wretched little fish darting in the irrigation canals.
 
-Now it is the eve of the Lunar New Year and the apartment complex I'm staying at in Changzhou has become a war zone. Fireworks explode overhead like artillery shells. Flashes of raging colours. Sizzling plumes of smoke. The noise is deafening. There are no safety codes around here — the bomblets violently burst between buildings, flare up balconies and windows, ricochet off clothes lines and AC units.
+Now it is the eve of the Lunar New Year and the apartment complex I'm staying at has become a war zone. Fireworks explode overhead like artillery shells. Flashes of raging colours. Sizzling plumes of smoke. The noise is deafening. There are no safety codes around here — the bomblets violently burst between buildings, flare up balconies and windows, ricochet off clothes lines and AC units.
 
 I watch a middle aged couple mischievously fill an empty oil barrel with fireworks and set it alight. Just another pillar of festive hellfire, sending the city into a seizure of lights. What is this obsession with infernos? Where has it suddenly come from? Nowhere is safe.
 
