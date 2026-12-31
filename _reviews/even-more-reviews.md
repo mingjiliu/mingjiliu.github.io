@@ -339,7 +339,7 @@ You can probably guess that the film has some jarring structural qualities to it
 
 ## 5 November 2018 — Low-effort October 2018 reviews
 
-Christ, it's November already and I'm twenty-seven. *Ne cherchez plus mon coeur; les bêtes l'ont mangé.* "My heart is lost; the beasts have eaten it."
+Christ, it's November already and I'm two months away from being forty-years-old. *Ne cherchez plus mon coeur; les bêtes l'ont mangé.* "My heart is lost; the beasts have eaten it."
 
 ### *Those Who Leave and Those Who Stay*, Elena Ferrante
 
